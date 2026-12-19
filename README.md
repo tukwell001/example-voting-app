@@ -103,8 +103,8 @@ This is a basic HTTP smoke test. It verifies that the Vote application image bui
 ### Assessment baseline and verification
 
 - Required baseline commit: `63e9150ca17af4ed05880d4245e486481f73fcb4`
-- Implementation commit: To be recorded after committing the changes.
-- Tested pull request commit: To be recorded after the GitHub Actions run.
+- Implementation commit: 4a352b3205a25d7128187ea7a418adb60abf5a53
+- Tested pull request commit: 4a352b3205a25d7128187ea7a418adb60abf5a53
 
 ### Local tool versions
 
@@ -112,3 +112,5 @@ This is a basic HTTP smoke test. It verifies that the Vote application image bui
 - Docker Engine: 28.1.1
 - Docker Compose: v2.36.0-desktop.1
 - Git: 2.51.0
+
+
